@@ -1,0 +1,34 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Index-First",
+  "theme": "coral",
+  "axes": "light/grotesk-sans/warm",
+  "hero": "Stage",
+  "nav": "masthead",
+  "footer": "letter close",
+  "imagery": "photographs, library 1, muted · product sample in hero-dossier",
+  "photos": [
+   "Test_tubes_in_rack.jpg"
+  ],
+  "entry": "index.html",
+  "fingerprint": "Hanging|Asymmetric spans|Hairline|Solid|Tightly cropped|None",
+  "sections": [
+   "Hero (Stage desk tableau)",
+   "Index (Ten disciplines)",
+   "Switcher (Three transitions on board)",
+   "Split (Philosophy + muted photo)",
+   "Statement (Shaw quote)",
+   "Rows (Three regions)",
+   "Footer (Letter close + newsletter)"
+  ],
+  "signature": "layered cotton Market Access dossier tableau with unboxed pressed coral Reimbursed ink stamp",
+  "waived": [
+   "85"
+  ],
+  "prompt": "Redesign https://www.squares-pharmaconsulting.com for a serious pharmaceutical consulting company keeping the official logo and all information",
+  "date": "2026-12-14"
+ }
+]

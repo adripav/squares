@@ -1,0 +1,18 @@
+{
+  "scanned": "2026-12-14",
+  "findings": {
+    "fonts": "Avenir LT Heavy/Light, Proxima Nova Reg, DIN Next Light (Wix SSR inline CSS, homepage.html)",
+    "palette": "Primary #132cb6 (--color_35), surfaces #ffffff / #f5f5f5, ink #121212 / #000000 (homepage.html)",
+    "motion": "Wix StylableButton transition: all 0.2s ease; no motion library",
+    "spacing": "Wix absolute/mesh pixel grid (off 4px scale)",
+    "framework": "Live Wix site (no local source repo; standalone HTML/CSS/JS rebuild in scratch/squares-pharmaconsulting)"
+  },
+  "preserve": [
+    "Brand primary #132cb6 (unless user asks to drop brand lock)",
+    "All real homepage content, navigation destinations, contact details, and newsletter form"
+  ],
+  "introduce": [
+    "Clean standalone HTML/CSS/JS codebase",
+    "Hallmark design system, tokens, shape, typography, hero discipline, accessible states, and gates"
+  ]
+}

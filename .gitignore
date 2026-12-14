@@ -1,0 +1,9 @@
+.DS_Store
+.vercel
+.hallmark/before.txt
+.hallmark/before.json
+.hallmark/before/
+.hallmark/shots/
+.hallmark/homepage.html
+.hallmark/headers.txt
+.hallmark/compare.html
