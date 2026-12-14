@@ -2,6 +2,32 @@
  {
   "mode": "redesign",
   "depth": "full",
+  "scope": "site",
+  "shape": "Index-First",
+  "theme": "coral",
+  "axes": "light/grotesk-sans/warm",
+  "hero": "Stage (/), Banner (subpages)",
+  "nav": "masthead",
+  "footer": "letter close",
+  "imagery": "photographs, library 1, muted · product sample in hero-dossier",
+  "photos": [
+   "Test_tubes_in_rack.jpg"
+  ],
+  "entry": "index.html",
+  "fingerprint": "Hanging|Asymmetric spans|Hairline|Solid|Tightly cropped|None",
+  "sections": [
+   "15 pages sharing locked Coral design.md system"
+  ],
+  "signature": "layered cotton Market Access dossier tableau with unboxed pressed coral Reimbursed ink stamp",
+  "waived": [
+   "85"
+  ],
+  "prompt": "Full 15-page sitemap redesign of squares-pharmaconsulting.com in locked Coral system",
+  "date": "2026-12-14"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
   "scope": "page",
   "shape": "Index-First",
   "theme": "coral",

@@ -7,3 +7,7 @@
 .hallmark/homepage.html
 .hallmark/headers.txt
 .hallmark/compare.html
+.hallmark/raw-pages/
+.hallmark/site-inventory.json
+.hallmark/site-content-dump.txt
+.hallmark/*sitemap*.xml

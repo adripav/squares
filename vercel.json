@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/about-1", "destination": "/about", "permanent": true },
+    { "source": "/market-access-1", "destination": "/market-access", "permanent": true },
+    { "source": "/evidence-generation-1", "destination": "/evidence-generation", "permanent": true },
+    { "source": "/book-online", "destination": "/publications", "permanent": true }
+  ]
+}
